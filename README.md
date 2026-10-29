@@ -49,7 +49,7 @@
 | QQ 交流群 | `1057540028` |
 | QQ 专题群 | `1077074552` |
 | Cool coffeeAI 交流 | `618179023` |
-| Telegram 聊天群 | [`t.me/chachachachalkf`](https://t.me/chachachachalkf) |
+| Telegram 聊天群 | [`t.me/coolcoffeeai`](https://t.me/coolcoffeeai) |
 | Telegram 频道 | [`t.me/chachachalkf`](https://t.me/chachachalkf) |
 
 ## 快速开始
