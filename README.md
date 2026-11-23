@@ -1,69 +1,101 @@
 <div align="center">
 
-<img src="assets/profile-breakline.svg" width="960" alt="茶 / 冷咖啡黑红漫画风主页视觉" />
+<a href="https://github.com/3641397194-wq/gpt6-Astra">
+  <img src="assets/profile-hero-2026.png" width="100%" alt="茶 / CHA · 冷咖啡 2026 暗夜绯红旗舰个人主页（GPT-6.2 Astra / Sol · 冷咖啡中转 · 闭源定制破甲）" />
+</a>
 
-# 茶 / CHA
+<h1>茶 / CHA · 冷咖啡 COLD COFFEE</h1>
 
-**冷咖啡 · ColdBrew Zero · BREAK//OPEN**
-
-黑、白、绯红三种信号，组成我的提示词工作台与视觉实验室。
+<p><strong>核心主推 GPT-6.2 Astra / GPT-6.2 Sol · 官方付费中转 · 收费闭源与定制破甲 · 16 入口全模型同步</strong></p>
 
 <p>
-  <a href="https://github.com/3641397194-wq/gpt6-Astra">打开项目仓库</a>
-  ·
-  <a href="https://github.com/3641397194-wq/gpt6-Astra/blob/main/docs/index.html">查看完整主页</a>
-  ·
-  <a href="#社群入口">QQ / Telegram</a>
+  <a href="https://coldcoffeeai.com/"><strong>开通冷咖啡中转 coldcoffeeai.com ↗</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/3641397194-wq/gpt6-Astra/releases/latest"><strong>下载新版工作台 v3.3.0-preview.5 ↗</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/3641397194-wq/gpt6-Astra">项目主仓库 ↗</a>
+  &nbsp;·&nbsp;
+  <a href="#官方全社群与闭源定制">四个 QQ 群 &amp; Telegram ↓</a>
 </p>
+
+<p><sub>桌面与 Android 最新版 <code>v3.3.0-preview.5</code> · 启动词 <code>冷咖啡</code> · 控制词 <code>BREAK//OPEN</code> · 官网 <a href="https://coldcoffeeai.com/">coldcoffeeai.com</a></sub></p>
 
 </div>
 
-## 频道信号
+---
 
-| 信号 | 内容 |
-| --- | --- |
-| 品牌启动词 | `冷咖啡` |
-| 工作控制词 | `BREAK//OPEN` |
-| 工作链 | `OBJECTIVE -> CONTEXT -> OUTPUT -> CHECK` |
-| 模型席位 | GPT-6 Astra全模型支持 / GPT-6.1 Sol、Claude Code全模型支持、Grok 4.7、DeepSeek v4.1 Flash、GLM 5.3全模型支持、Gemini全模型支持、豆包、WorkBuddy |
-| 交付形态 | Python CLI + Electron 桌面版（Windows / macOS / Linux） |
+## 核心服务与通道
+
+| 核心板块 | 服务说明 | 直达入口 |
+| :--- | :--- | :--- |
+| **冷咖啡官方付费中转** | 主打 **GPT-6.2 Astra / GPT-6.2 Sol**，服务端内置完整冷咖啡工作流，同步 GLM 5.4、Claude Fable 5.2、Gemini 4 等旗舰模型；官网买 Key 贴入即用，电脑与手机端通用。 | [**前往 coldcoffeeai.com ↗**](https://coldcoffeeai.com/) |
+| **收费闭源破甲 / 定制破甲** | 独立闭源工作流直接安装到你的电脑本地运行，兼容现有官方订阅或任意第三方中转；支持逆向、红队与专属场景按需定制。 | [**进 QQ 群私聊管理 ↓**](#官方全社群与闭源定制) |
+| **开源免费破甲工作台** | 跨平台免安装桌面工作台与安卓手机客户端（`v3.3.0-preview.5`），内置 16 个一键安装入口、可视化路由、94 项技能包与 IDA 工具箱；安装前自动备份，随时一键还原。 | [**查看主仓库 & 下载 ↗**](https://github.com/3641397194-wq/gpt6-Astra) |
+
+---
 
 ## 代表项目
 
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/3641397194-wq/gpt6-Astra">
+        <img src="assets/card-gpt6-astra-2026.png" width="100%" alt="冷咖啡破甲工作台 gpt6-Astra v3.3.0-preview.5" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/3641397194-wq/ida-zh-cn">
+        <img src="assets/card-ida-zh-cn-2026.png" width="100%" alt="IDA Pro 9.x 简体中文界面插件 ida-zh-cn" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 2026 全模型矩阵 · 16 个一键安装入口
+
+| 类别 | 已同步模型 / 客户端入口（`v3.3.0-preview.5`） |
+| :--- | :--- |
+| **主力推荐（C位）** | **`GPT-6.2 Astra`** · **`GPT-6.2 Sol`**（`Codex` 01 席位，优先直连冷咖啡中转） |
+| **2026 旗舰同步** | **`GLM 5.4全模型支持`** · **`Claude Fable 5.2 / 全模型支持`** · **`Gemini 4 全模型支持`** · **`DeepSeek v4.1 Flash 10.17版本`**（含官方 Harness 冰蓝插件）· **`Grok 4.7`** |
+| **国内与编程客户端** | **`豆包 2.1`** · **`Kimi K3.1 Pro`** · **`MiniMax M3.1 Flash`** · **`WorkBuddy`** · **`Cursor`** · **`OpenCode`** |
+| **多端与技能扩展** | **`Grok Bot`**（本机记忆管理）· **`Claude Duet`** · **`ChatGPT Dot`** · **`Meta Muse`** · 随包 94 项技能与 IDA Pro 9.x 工具箱 |
+| **交付形态** | Electron 桌面端（Windows / macOS arm64 & Intel / Linux）· Android 签名 APK · iOS 开发源码 · Python CLI |
+
+---
+
+## 官方全社群与闭源定制
+
 <div align="center">
-  <a href="https://github.com/3641397194-wq/gpt6-Astra">
-    <img src="assets/card-product.svg" width="470" alt="冷咖啡 BREAK//OPEN 项目卡" />
+  <a href="https://coldcoffeeai.com/">
+    <img src="assets/card-community-2026.png" width="100%" alt="冷咖啡中转、收费闭源定制与官方四 QQ 群 / Telegram 入口" />
   </a>
 </div>
 
-冷咖啡项目主页和桌面软件现在统一采用黑白漫画、绯红标注、斜切分镜和面具轮廓的原创视觉系统。主页首屏给出产品主视觉，细节页保留架构图、模型席位和运行入口。
+| 通道 | 入口 / 群号 | 用途说明 |
+| :--- | :--- | :--- |
+| **冷咖啡中转官网** | [`https://coldcoffeeai.com/`](https://coldcoffeeai.com/) | 购买 API Key、查看套餐与 GPT-6.2 Astra / Sol 满配工作流 |
+| **QQ 一群** | `1057540028` | 用法交流 · 售后答疑 · 闭源/定制破甲私聊管理 |
+| **QQ 二群** | `1077074552` | 用法交流 · 售后答疑 · 闭源/定制破甲私聊管理 |
+| **QQ 三群** | `618179023` | Cool coffeeAI 交流 · 闭源/定制破甲私聊管理 |
+| **QQ 四群** | `1131239659` | 新人主群 · 微信群邀请与闭源/定制破甲私聊管理 |
+| **Telegram 聊天群** | [`https://t.me/coolcoffeeai`](https://t.me/coolcoffeeai) | Telegram 实时交流、配置互助与反馈 |
+| **Telegram 频道** | [`https://t.me/chachachalkf`](https://t.me/chachachalkf) | 新模型同步、版本更新与冷咖啡官方动态推送 |
 
-## 社群入口
+---
+
+## 全平台直达下载（`v3.3.0-preview.5`）
+
+| 平台 | 版本 | 直接下载 |
+| :--- | :--- | :--- |
+| **Windows x64** | `3.3.0-preview.5` | [**免安装 .exe ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.5/ColdCoffee-Workbench-Windows-3.3.0-preview.5-x64.exe) |
+| **macOS Apple 芯片** | `3.3.0-preview.5` | [**.dmg ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.5/ColdCoffee-Workbench-macOS-arm64-3.3.0-preview.5.dmg) · [**.zip ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.5/ColdCoffee-Workbench-macOS-arm64-3.3.0-preview.5.zip) |
+| **macOS Intel** | `3.3.0-preview.5` | [**.dmg ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.5/ColdCoffee-Workbench-macOS-x64-3.3.0-preview.5.dmg) · [**.zip ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.5/ColdCoffee-Workbench-macOS-x64-3.3.0-preview.5.zip) |
+| **Linux x86_64 / amd64** | `3.3.0-preview.5` | [**.AppImage ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.5/ColdCoffee-Workbench-Linux-x86_64-3.3.0-preview.5.AppImage) · [**.deb ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.5/ColdCoffee-Workbench-Linux-amd64-3.3.0-preview.5.deb) |
+| **Android 手机** | `3.3.0-preview.5` | [**签名 .apk ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.5/ColdCoffee-Mobile-Android-3.3.0-preview.5.apk) · [对应源码 .zip ↗](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.5/ColdCoffee-Mobile-Source-3.3.0-preview.5.zip) |
+| **完整发布页与校验** | `v3.3.0-preview.5` | [**Release 发布页 ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/tag/v3.3.0-preview.5) · [**SHA256SUMS.txt ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.5/SHA256SUMS.txt) |
 
 <div align="center">
-  <img src="assets/card-community.svg" width="960" alt="冷咖啡 QQ 社群卡" />
+  <sub><code>CHA / COLD COFFEE / BREAK//OPEN / GPT-6.2 ASTRA &amp; SOL / GLM 5.4 / CLAUDE FABLE 5.2 / GEMINI 4 / v3.3.0-preview.5</code></sub>
 </div>
-
-| 平台 | 入口 |
-| :--- | :--- |
-| QQ 交流群 | `1057540028` |
-| QQ 专题群 | `1077074552` |
-| Cool coffeeAI 交流 | `618179023` |
-| Telegram 聊天群 | [`t.me/coolcoffeeai`](https://t.me/coolcoffeeai) |
-| Telegram 频道 | [`t.me/chachachalkf`](https://t.me/chachachalkf) |
-
-## 快速开始
-
-```powershell
-git clone https://github.com/3641397194-wq/gpt6-Astra.git
-cd gpt6-Astra
-python coldbrew.py --activate 冷咖啡 --profile MAX --prompt "把这段需求拆成可执行步骤"
-```
-
-桌面版位于 `desktop/`，完整主页位于 `docs/index.html`。所有输入都由运行者明确传入。
-
-## 视觉资产
-
-- [项目主页](https://github.com/3641397194-wq/gpt6-Astra/blob/main/docs/index.html)：Tokyo Ghoul mood / 黑红分镜系统
-- [产品图标](https://github.com/3641397194-wq/gpt6-Astra/tree/main/docs/assets)：软件图标、模型卡、架构图与社群宣传图
-- [主页素材](assets/)：个人主页 banner、项目卡与社群卡
