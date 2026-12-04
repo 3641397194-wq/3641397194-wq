@@ -11,14 +11,14 @@
 <p>
   <a href="https://coldcoffeeai.com/"><strong>开通冷咖啡中转 coldcoffeeai.com ↗</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/3641397194-wq/gpt6-Astra/releases/latest"><strong>下载新版工作台 v3.3.0-preview.5 ↗</strong></a>
+  <a href="https://github.com/3641397194-wq/gpt6-Astra/releases/latest"><strong>下载新版工作台 v3.3.0-preview.6 ↗</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/3641397194-wq/gpt6-Astra">项目主仓库 ↗</a>
   &nbsp;·&nbsp;
   <a href="#官方全社群与闭源定制">四个 QQ 群 &amp; Telegram ↓</a>
 </p>
 
-<p><sub>桌面与 Android 最新版 <code>v3.3.0-preview.5</code> · 启动词 <code>冷咖啡</code> · 控制词 <code>BREAK//OPEN</code> · 官网 <a href="https://coldcoffeeai.com/">coldcoffeeai.com</a></sub></p>
+<p><sub>桌面最新 <code>v3.3.0-preview.6</code> · Android / iOS 最新 <code>v3.3.0-preview.10</code> · 启动词 <code>冷咖啡</code> · 控制词 <code>BREAK//OPEN</code> · 官网 <a href="https://coldcoffeeai.com/">coldcoffeeai.com</a></sub></p>
 
 </div>
 
@@ -28,9 +28,9 @@
 
 | 核心板块 | 服务说明 | 直达入口 |
 | :--- | :--- | :--- |
-| **冷咖啡官方付费中转** | 主打 **GPT-6.2 Astra / GPT-6.2 Sol**，服务端内置完整冷咖啡工作流，同步 GLM 5.4、Claude Fable 5.2、Gemini 4 等旗舰模型；官网买 Key 贴入即用，电脑与手机端通用。 | [**前往 coldcoffeeai.com ↗**](https://coldcoffeeai.com/) |
+| **冷咖啡官方付费中转** | 主打 **GPT-6.2 Astra / GPT-6.2 Sol**，服务端内置完整冷咖啡工作流，同步 **GLM 5.4、Claude Fable 5.2、Gemini 4、Kimi K3.1 Pro、MiniMax M4、Qwen4-Max** 等旗舰模型；官网买 Key 贴入即用，电脑与手机端通用。 | [**前往 coldcoffeeai.com ↗**](https://coldcoffeeai.com/) |
 | **收费闭源破甲 / 定制破甲** | 独立闭源工作流直接安装到你的电脑本地运行，兼容现有官方订阅或任意第三方中转；支持逆向、红队与专属场景按需定制。 | [**进 QQ 群私聊管理 ↓**](#官方全社群与闭源定制) |
-| **开源免费破甲工作台** | 跨平台免安装桌面工作台与安卓手机客户端（`v3.3.0-preview.5`），内置 16 个一键安装入口、可视化路由、94 项技能包与 IDA 工具箱；安装前自动备份，随时一键还原。 | [**查看主仓库 & 下载 ↗**](https://github.com/3641397194-wq/gpt6-Astra) |
+| **开源免费破甲工作台** | 跨平台免安装桌面工作台（`v3.3.0-preview.6`）与安卓/iOS 手机客户端（`v3.3.0-preview.10`），内置 16 个一键安装入口、可视化路由、94 项技能包与 IDA 工具箱；安装前自动备份，随时一键还原。 | [**查看主仓库 & 下载 ↗**](https://github.com/3641397194-wq/gpt6-Astra) |
 
 ---
 
@@ -40,7 +40,7 @@
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/3641397194-wq/gpt6-Astra">
-        <img src="assets/card-gpt6-astra-2026.png" width="100%" alt="冷咖啡破甲工作台 gpt6-Astra v3.3.0-preview.5" />
+        <img src="assets/card-gpt6-astra-2026.png" width="100%" alt="冷咖啡破甲工作台 gpt6-Astra v3.3.0-preview.6" />
       </a>
     </td>
     <td width="50%" align="center">
@@ -55,11 +55,11 @@
 
 ## 2026 全模型矩阵 · 16 个一键安装入口
 
-| 类别 | 已同步模型 / 客户端入口（`v3.3.0-preview.5`） |
+| 类别 | 已同步模型 / 客户端入口（`2026.12` 最新同步） |
 | :--- | :--- |
 | **主力推荐（C位）** | **`GPT-6.2 Astra`** · **`GPT-6.2 Sol`**（`Codex` 01 席位，优先直连冷咖啡中转） |
-| **2026 旗舰同步** | **`GLM 5.4全模型支持`** · **`Claude Fable 5.2 / 全模型支持`** · **`Gemini 4 全模型支持`** · **`DeepSeek v4.1 Flash 10.17版本`**（含官方 Harness 冰蓝插件）· **`Grok 4.7`** |
-| **国内与编程客户端** | **`豆包 2.1`** · **`Kimi K3.1 Pro`** · **`MiniMax M3.1 Flash`** · **`WorkBuddy`** · **`Cursor`** · **`OpenCode`** |
+| **2026 旗舰同步** | **`GLM 5.4全模型支持`** · **`Claude Fable 5.2 / 全模型支持`** · **`Gemini 4 全模型支持`** · **`Qwen4-Max`** · **`DeepSeek v4.1 Flash 10.17版本`**（含官方 Harness 冰蓝插件）· **`Grok 4.7`** |
+| **国内与编程客户端** | **`豆包 2.1`** · **`Kimi K3.1 Pro`** · **`MiniMax M4`** · **`WorkBuddy`** · **`Cursor`** · **`OpenCode`** |
 | **多端与技能扩展** | **`Grok Bot`**（本机记忆管理）· **`Claude Duet`** · **`ChatGPT Dot`** · **`Meta Muse`** · 随包 94 项技能与 IDA Pro 9.x 工具箱 |
 | **交付形态** | Electron 桌面端（Windows / macOS arm64 & Intel / Linux）· Android 签名 APK · iOS 开发源码 · Python CLI |
 
@@ -85,17 +85,18 @@
 
 ---
 
-## 全平台直达下载（`v3.3.0-preview.5`）
+## 全平台直达下载（桌面 `v3.3.0-preview.6` · 移动端 `v3.3.0-preview.10`）
 
 | 平台 | 版本 | 直接下载 |
 | :--- | :--- | :--- |
-| **Windows x64** | `3.3.0-preview.5` | [**免安装 .exe ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.5/ColdCoffee-Workbench-Windows-3.3.0-preview.5-x64.exe) |
-| **macOS Apple 芯片** | `3.3.0-preview.5` | [**.dmg ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.5/ColdCoffee-Workbench-macOS-arm64-3.3.0-preview.5.dmg) · [**.zip ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.5/ColdCoffee-Workbench-macOS-arm64-3.3.0-preview.5.zip) |
-| **macOS Intel** | `3.3.0-preview.5` | [**.dmg ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.5/ColdCoffee-Workbench-macOS-x64-3.3.0-preview.5.dmg) · [**.zip ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.5/ColdCoffee-Workbench-macOS-x64-3.3.0-preview.5.zip) |
-| **Linux x86_64 / amd64** | `3.3.0-preview.5` | [**.AppImage ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.5/ColdCoffee-Workbench-Linux-x86_64-3.3.0-preview.5.AppImage) · [**.deb ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.5/ColdCoffee-Workbench-Linux-amd64-3.3.0-preview.5.deb) |
-| **Android 手机** | `3.3.0-preview.5` | [**签名 .apk ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.5/ColdCoffee-Mobile-Android-3.3.0-preview.5.apk) · [对应源码 .zip ↗](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.5/ColdCoffee-Mobile-Source-3.3.0-preview.5.zip) |
-| **完整发布页与校验** | `v3.3.0-preview.5` | [**Release 发布页 ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/tag/v3.3.0-preview.5) · [**SHA256SUMS.txt ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.5/SHA256SUMS.txt) |
+| **Windows x64** | `3.3.0-preview.6` | [**免安装 .exe ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.6/ColdCoffee-Workbench-Windows-3.3.0-preview.6-x64.exe) |
+| **macOS Apple 芯片** | `3.3.0-preview.6` | [**.dmg ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.6/ColdCoffee-Workbench-macOS-arm64-3.3.0-preview.6.dmg) · [**.zip ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.6/ColdCoffee-Workbench-macOS-arm64-3.3.0-preview.6.zip) |
+| **macOS Intel** | `3.3.0-preview.6` | [**.dmg ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.6/ColdCoffee-Workbench-macOS-x64-3.3.0-preview.6.dmg) · [**.zip ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.6/ColdCoffee-Workbench-macOS-x64-3.3.0-preview.6.zip) |
+| **Linux x86_64 / amd64** | `3.3.0-preview.6` | [**.AppImage ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.6/ColdCoffee-Workbench-Linux-x86_64-3.3.0-preview.6.AppImage) · [**.deb ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.6/ColdCoffee-Workbench-Linux-amd64-3.3.0-preview.6.deb) |
+| **Android 手机** | `3.3.0-preview.10` | [**签名 .apk ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/android-v3.3.0-preview.10/ColdCoffee-Mobile-Android-3.3.0-preview.10.apk) · [对应源码 .zip ↗](https://github.com/3641397194-wq/gpt6-Astra/releases/download/android-v3.3.0-preview.10/ColdCoffee-Mobile-Source-3.3.0-preview.10.zip) |
+| **iPhone / iOS** | `3.3.0-preview.10 开发版` | [**iOS 源码 .zip ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/ios-v3.3.0-preview.10/ColdCoffee-iOS-Source-3.3.0-preview.10.zip) · [无签名 .app ↗](https://github.com/3641397194-wq/gpt6-Astra/releases/download/ios-v3.3.0-preview.10/ColdCoffee-iOS-Unsigned-3.3.0-preview.10.zip) · [SHA256SUMS-iOS.txt ↗](https://github.com/3641397194-wq/gpt6-Astra/releases/download/ios-v3.3.0-preview.10/SHA256SUMS-iOS.txt) |
+| **完整发布页与校验** | `v3.3.0-preview.6` | [**桌面 Release ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/tag/v3.3.0-preview.6) · [**SHA256SUMS.txt ↗**](https://github.com/3641397194-wq/gpt6-Astra/releases/download/v3.3.0-preview.6/SHA256SUMS.txt) |
 
 <div align="center">
-  <sub><code>CHA / COLD COFFEE / BREAK//OPEN / GPT-6.2 ASTRA &amp; SOL / GLM 5.4 / CLAUDE FABLE 5.2 / GEMINI 4 / v3.3.0-preview.5</code></sub>
+  <sub><code>CHA / COLD COFFEE / BREAK//OPEN / GPT-6.2 ASTRA &amp; SOL / GLM 5.4 / CLAUDE FABLE 5.2 / GEMINI 4 / KIMI K3.1 PRO / MINIMAX M4 / QWEN4-MAX / v3.3.0-preview.6</code></sub>
 </div>
