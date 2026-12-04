@@ -30,7 +30,7 @@
 | :--- | :--- | :--- |
 | **冷咖啡官方付费中转** | 主打 **GPT-6.2 Astra / GPT-6.2 Sol**，服务端内置完整冷咖啡工作流，同步 **GLM 5.4、Claude Fable 5.2、Gemini 4、Kimi K3.1 Pro、MiniMax M4、Qwen4-Max** 等旗舰模型；官网买 Key 贴入即用，电脑与手机端通用。 | [**前往 coldcoffeeai.com ↗**](https://coldcoffeeai.com/) |
 | **收费闭源破甲 / 定制破甲** | 独立闭源工作流直接安装到你的电脑本地运行，兼容现有官方订阅或任意第三方中转；支持逆向、红队与专属场景按需定制。 | [**进 QQ 群私聊管理 ↓**](#官方全社群与闭源定制) |
-| **开源免费破甲工作台** | 跨平台免安装桌面工作台（`v3.3.0-preview.6`）与安卓/iOS 手机客户端（`v3.3.0-preview.10`），内置 16 个一键安装入口、可视化路由、94 项技能包与 IDA 工具箱；安装前自动备份，随时一键还原。 | [**查看主仓库 & 下载 ↗**](https://github.com/3641397194-wq/gpt6-Astra) |
+| **开源免费破甲工作台** | 跨平台免安装桌面工作台（`v3.3.0-preview.6`）与安卓/iOS 手机客户端（`v3.3.0-preview.10`），内置 16 个一键安装入口、**WorkBuddy 暗夜绯红战情指挥舱（6 专精 Subagents + 7 `/coldcoffee:*` 斜杠）**、**DeepSeek Harness 冰蓝插件 v0.2.0**、全客户端六通道战术套件、可视化路由、94 项技能包与 IDA 工具箱；安装前自动备份，随时一键还原。 | [**查看主仓库 & 下载 ↗**](https://github.com/3641397194-wq/gpt6-Astra) |
 
 ---
 
@@ -59,8 +59,8 @@
 | :--- | :--- |
 | **主力推荐（C位）** | **`GPT-6.2 Astra`** · **`GPT-6.2 Sol`**（`Codex` 01 席位，优先直连冷咖啡中转） |
 | **2026 旗舰同步** | **`GLM 5.4全模型支持`** · **`Claude Fable 5.2 / 全模型支持`** · **`Gemini 4 全模型支持`** · **`Qwen4-Max`** · **`DeepSeek v4.1 Flash 10.17版本`**（含官方 Harness 冰蓝插件）· **`Grok 4.7`** |
-| **国内与编程客户端** | **`豆包 2.1`** · **`Kimi K3.1 Pro`** · **`MiniMax M4`** · **`WorkBuddy`** · **`Cursor`** · **`OpenCode`** |
-| **多端与技能扩展** | **`Grok Bot`**（本机记忆管理）· **`Claude Duet`** · **`ChatGPT Dot`** · **`Meta Muse`** · 随包 94 项技能与 IDA Pro 9.x 工具箱 |
+| **国内与编程客户端** | **`WorkBuddy`**（含 6 专精 Subagents + 7 斜杠 + 暗夜绯红战情指挥舱）· **`Cursor`**（7 斜杠 + MCP）· **`Kimi K3.1 Pro`** · **`MiniMax M4`** · **`豆包 2.1`** · **`OpenCode`** |
+| **多端与战情扩展** | **Strike Suite v2.0**（全系 6 通道战术工作流 + Claude/Codex/Cursor 原生指令）· **`Grok Bot`**（本机记忆管理）· **`Claude Duet`** · **`ChatGPT Dot`** · **`Meta Muse`** · 随包 94 项技能与 IDA Pro 9.x 工具箱 |
 | **交付形态** | Electron 桌面端（Windows / macOS arm64 & Intel / Linux）· Android 签名 APK · iOS 开发源码 · Python CLI |
 
 ---
