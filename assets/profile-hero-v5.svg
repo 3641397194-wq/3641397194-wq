@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 500" width="1600" height="500" role="img" aria-labelledby="title desc">
+  <title id="title">茶 / CHA · 冷咖啡 COLD COFFEE v5.0 霓虹黑曜旗舰个人主页横幅</title>
+  <desc id="desc">Neon Obsidian Violet and Crimson GitHub Profile hero banner for Cha / ColdCoffee v5.0 featuring GPT-6.3 Astra, GPT-6.2 Sol, live AI workbench topology, and coldcoffeeai.com relay.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07060b"/>
+      <stop offset="55%" stop-color="#130e22"/>
+      <stop offset="100%" stop-color="#1c0a16"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="15%" cy="15%" r="48%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity=".34"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="86%" cy="22%" r="46%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity=".30"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="50%" stop-color="#f43f5e"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#a855f7" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <filter id="boltGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="500" rx="24" fill="url(#bg)"/>
+  <rect width="1600" height="500" rx="24" fill="url(#grid)"/>
+  <rect width="1600" height="500" rx="24" fill="url(#g1)"/>
+  <rect width="1600" height="500" rx="24" fill="url(#g2)"/>
+  <rect x="1.5" y="1.5" width="1597" height="497" rx="23" fill="none" stroke="url(#accent)" stroke-opacity=".46" stroke-width="2"/>
+
+  <!-- Diagonal Cyber Accent Lines + Electric Purple Lightning Strikes -->
+  <path d="M980 0 L1320 500 M1040 0 L1380 500" stroke="#f43f5e" stroke-opacity=".14" stroke-width="2"/>
+  <path d="M1160 0 L1500 500" stroke="#a855f7" stroke-opacity=".16" stroke-width="2"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#boltGlow)">
+    <path d="M1032 0 L998 66 L1044 108 L992 184 L1038 232 L988 318 L1034 374 L996 456 L1022 500" stroke="#a855f7" stroke-width="6.2" opacity=".68"/>
+    <path d="M1032 0 L998 66 L1044 108 L992 184 L1038 232 L988 318 L1034 374 L996 456 L1022 500" stroke="#e9d5ff" stroke-width="2.5"/>
+    <path d="M1032 0 L998 66 L1044 108 L992 184 L1038 232 L988 318 L1034 374 L996 456 L1022 500" stroke="#ffffff" stroke-width="1.15"/>
+    <path d="M998 66 L958 98 L970 128 M1044 108 L1078 134 M988 318 L948 346 M1034 374 L1072 404" stroke="#f43f5e" stroke-width="1.6" opacity=".88"/>
+    <path d="M620 0 L594 42 L624 76 L588 122 M1534 0 L1564 62 L1528 118 L1572 184 L1540 256 L1578 336 L1542 426" stroke="#a855f7" stroke-width="4.8" opacity=".56"/>
+    <path d="M620 0 L594 42 L624 76 L588 122 M1534 0 L1564 62 L1528 118 L1572 184 L1540 256 L1578 336 L1542 426" stroke="#e9d5ff" stroke-width="1.9"/>
+    <path d="M620 0 L594 42 L624 76 L588 122 M1534 0 L1564 62 L1528 118 L1572 184 L1540 256 L1578 336 L1542 426" stroke="#ffffff" stroke-width="0.9"/>
+    <circle cx="992" cy="184" r="3.6" fill="#ffffff"/>
+    <circle cx="988" cy="318" r="3.2" fill="#e9d5ff"/>
+    <circle cx="1572" cy="184" r="3.2" fill="#f43f5e"/>
+  </g>
+
+  <g transform="translate(76 62)">
+    <rect width="386" height="32" rx="16" fill="rgba(168,85,247,0.16)" stroke="#a855f7" stroke-opacity=".5"/>
+    <circle cx="18" cy="16" r="5" fill="#22d3ee"/>
+    <text x="34" y="21" fill="#e9d5ff" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">CHA // COLD COFFEE v5.0 // NEON OBSIDIAN</text>
+
+    <text x="0" y="114" fill="#f8f7fc" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" font-size="68" font-weight="800">茶 / 冷咖啡</text>
+    <text x="0" y="166" fill="url(#accent)" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="800">COLD COFFEE v5.0 · 霓虹黑曜全栈 AI 工作台</text>
+    <text x="0" y="206" fill="#a19bb8" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" font-size="17">GPT-6.3 Astra / GPT-6.2 Sol 官方付费中转（国内免梯直连） · 收费闭源与定制破甲 · 多端工作台</text>
+
+    <g transform="translate(0 248)" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700">
+      <rect width="194" height="40" rx="10" fill="rgba(168,85,247,0.22)" stroke="#c084fc"/>
+      <text x="97" y="25" text-anchor="middle" fill="#fff">coldcoffeeai.com</text>
+
+      <rect x="208" width="174" height="40" rx="10" fill="rgba(244,63,94,0.20)" stroke="#fb7185"/>
+      <text x="295" y="25" text-anchor="middle" fill="#fecdd3">GPT-6.3 Astra</text>
+
+      <rect x="396" width="166" height="40" rx="10" fill="rgba(34,211,238,0.14)" stroke="#22d3ee"/>
+      <text x="479" y="25" text-anchor="middle" fill="#67e8f9">16 INSTALLERS</text>
+
+      <rect x="576" width="184" height="40" rx="10" fill="rgba(16,185,129,0.14)" stroke="#10b981"/>
+      <text x="668" y="25" text-anchor="middle" fill="#6ee7b7">LIVE TELEMETRY</text>
+    </g>
+
+    <text x="0" y="324" fill="#8b83a4" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="12.8">MODELS: GPT-6.3 Astra · GPT-6.2 Sol · GLM 5.4 · Claude Fable 5.2 · Gemini 4 · DeepSeek-V4.1-Flash-1214</text>
+    <text x="0" y="348" fill="#8b83a4" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="12.8">MORE: Kimi K3.1 Pro · MiniMax M4 / Highspeed · Qwen4-Max · Doubao 2.1 · OpenCode · WorkBuddy · Cursor</text>
+    <text x="0" y="378" fill="#67e8f9" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="12.8">ACTIVATION: 冷咖啡 // BREAK//OPEN // QQ: 1057540028 · 1077074552 · 618179023 · 1131239659 // TG: t.me/coolcoffeeai</text>
+  </g>
+
+  <!-- Right Emblem Card -->
+  <g transform="translate(1086 64)">
+    <rect width="444" height="364" rx="20" fill="rgba(12,10,21,0.88)" stroke="rgba(168,85,247,0.42)" stroke-width="1.5"/>
+    <text x="24" y="36" fill="#c084fc" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="2">SYSTEM TELEMETRY // v5.0</text>
+    <line x1="24" y1="50" x2="420" y2="50" stroke="rgba(168,85,247,0.22)"/>
+
+    <!-- Mini Topology Diagram -->
+    <g transform="translate(24 72)">
+      <rect width="176" height="62" rx="10" fill="#171228" stroke="#a855f7"/>
+      <text x="14" y="25" fill="#c084fc" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="700">CLIENT + GATEWAY</text>
+      <text x="14" y="48" fill="#f8f7fc" font-family="sans-serif" font-size="13.5" font-weight="700">16 入口一键破甲</text>
+
+      <line x1="176" y1="31" x2="220" y2="31" stroke="#22d3ee" stroke-width="2" stroke-dasharray="4 4"/>
+      <circle cx="198" cy="31" r="4" fill="#22d3ee"/>
+
+      <rect x="220" width="176" height="62" rx="10" fill="#211020" stroke="#f43f5e"/>
+      <text x="234" y="25" fill="#fda4af" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="700">ANTI-REFUSAL CORE</text>
+      <text x="234" y="48" fill="#f8f7fc" font-family="sans-serif" font-size="13.5" font-weight="700">低拒答直出引擎</text>
+
+      <line x1="308" y1="62" x2="308" y2="104" stroke="#f43f5e" stroke-width="2" stroke-dasharray="4 4"/>
+      <circle cx="308" cy="83" r="4" fill="#f43f5e"/>
+
+      <rect x="0" y="104" width="396" height="66" rx="10" fill="#121c28" stroke="#22d3ee"/>
+      <text x="16" y="128" fill="#67e8f9" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="700">LIVE WORKBENCH + WORKBUDDY COCKPIT v5.0</text>
+      <text x="16" y="153" fill="#f8f7fc" font-family="sans-serif" font-size="14" font-weight="700">实时五节点动画拓扑 · 融合开源技能 · 6 引擎 MCP</text>
+
+      <rect x="0" y="188" width="396" height="72" rx="10" fill="#0d1e1b" stroke="#10b981"/>
+      <text x="16" y="212" fill="#6ee7b7" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="700">OFFICIAL RELAY · DIRECT CN ACCESS</text>
+      <text x="16" y="236" fill="#f8f7fc" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="14.5" font-weight="800">https://coldcoffeeai.com/v1</text>
+      <text x="16" y="252" fill="#a19bb8" font-family="sans-serif" font-size="11.5">免梯直连 · 内置工作流 · 桌面 / Android / iOS 全端通用</text>
+    </g>
+  </g>
+</svg>
